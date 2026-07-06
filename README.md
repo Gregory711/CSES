@@ -4,4 +4,4 @@ This repo stores my solutions and notes for the CSES problem set: https://cses.f
 
 # Rust
 
-When in the `rust` subfolder you can run the solutions using commands like `cargo run --release -p intro_001_weird_algorithm`
+When in the `rust` subfolder you can run the solutions using commands like `echo 3 | cargo run --release -p intro_001_weird_algorithm`
