@@ -5,3 +5,7 @@ version = 3
 [[package]]
 name = "intro_01_weird_algorithm"
 version = "0.1.0"
+
+[[package]]
+name = "intro_02_missing_number"
+version = "0.1.0"
