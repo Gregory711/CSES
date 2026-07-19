@@ -11,4 +11,4 @@ If you have input in a file you can use commands like `cat intro/02_missing_numb
 ## Progress
 
 ### Intro
-[██░░░░░░░░░░░░░░░░░░░░░░] 2 / 24
+[███░░░░░░░░░░░░░░░░░░░░░] 3 / 24
