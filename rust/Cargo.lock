@@ -13,3 +13,7 @@ version = "0.1.0"
 [[package]]
 name = "intro_03_repetitions"
 version = "0.1.0"
+
+[[package]]
+name = "intro_04_increasing_array"
+version = "0.1.0"
