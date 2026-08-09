@@ -21,3 +21,7 @@ version = "0.1.0"
 [[package]]
 name = "intro_05_permutations"
 version = "0.1.0"
+
+[[package]]
+name = "intro_06_number_spiral"
+version = "0.1.0"
